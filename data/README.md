@@ -1,0 +1,2 @@
+- `harvest.csv`: the training set, scraped from the challenge archive. 4,224 reviews; columns `review_id, place, sentiment, review_text`. This is the 94.9% snapshot used for the final model.
+- `test.csv`: the challenge test set. 1,069 reviews; columns `id, review`.

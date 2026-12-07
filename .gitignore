@@ -1,0 +1,9 @@
+# generated outputs
+outputs/
+pipeline/out/
+# python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
